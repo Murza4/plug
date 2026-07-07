@@ -1,0 +1,10 @@
+build/
+cmake-build-*/
+DerivedData/
+renders/
+renders_check/
+*.jucer
+*.vst3
+*.component
+*.app
+.DS_Store
